@@ -1,19 +1,19 @@
 <div align="center">
 
-# 🎓✨ CampusDesk — Student & Marks Manager ✨🎓
+<h1>🎓✨ CampusDesk — Student &amp; Marks Manager ✨🎓</h1>
 
-### *Pure Java. No external libraries. Ranked lists, search, class stats, and CSV save/load.*
+<h3><em>Pure Java. No external libraries. Ranked lists, search, class stats, and CSV save/load.</em></h3>
 
-![CampusDesk](https://img.shields.io/badge/🎓_CampusDesk-v1-ED8B00?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-Pure_JDK-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![No Libraries](https://img.shields.io/badge/No_External_Libraries-✅-16A67A?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-Done_Properly-0B1220?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+<img src="https://img.shields.io/badge/🎓_CampusDesk-v1-ED8B00?style=for-the-badge" alt="CampusDesk">
+<img src="https://img.shields.io/badge/Java-Pure_JDK-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/No_External_Libraries-✅-16A67A?style=for-the-badge" alt="No Libraries">
+<img src="https://img.shields.io/badge/OOP-Done_Properly-0B1220?style=for-the-badge" alt="OOP">
+<img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License">
 
-**A Java console app that manages students and their marks — built with pure JDK, so anyone can compile and run it.**
+<p><strong>A Java console app that manages students and their marks — built with pure JDK, so anyone can compile and run it.</strong></p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&logo=github)](https://github.com/aryancodes-dev/campusdesk)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-aryancodes--dev.github.io-0B1220?style=for-the-badge)](https://aryancodes-dev.github.io/)
+<a href="https://github.com/aryancodes-dev/campusdesk"><img src="https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&amp;logo=github" alt="GitHub"></a>
+<a href="https://aryancodes-dev.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-aryancodes--dev.github.io-0B1220?style=for-the-badge" alt="Portfolio"></a>
 
 </div>
 
