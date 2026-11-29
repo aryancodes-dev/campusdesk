@@ -38,9 +38,10 @@
 
 <div align="center">
 
-| 🎓 | 📊 | 🔍 | 💾 |
-|:---:|:---:|:---:|:---:|
-| **Students** | **Marks & Grades** | **Search & Rank** | **CSV Save / Load** |
+<table>
+<tr><td>🎓</td><td>📊</td><td>🔍</td><td>💾</td></tr>
+<tr><td><strong>Students</strong></td><td><strong>Marks &amp; Grades</strong></td><td><strong>Search &amp; Rank</strong></td><td><strong>CSV Save / Load</strong></td></tr>
+</table>
 
 </div>
 
@@ -65,13 +66,14 @@
 
 <div align="center">
 
-| Skill | How CampusDesk proves it |
-|:---|:---|
-| 🧩 **OOP done properly** | Separate `Student` (data + grade logic) and `StudentManager` (list, search, sort, persistence) classes — not one giant file |
-| 📚 **Collections + Streams** | Search by name, sort by total marks, class average — with Java Collections and Streams |
-| 💾 **File persistence** | Students save to `students.csv` and reload on next run |
-| ✅ **Validation** | Duplicate roll numbers rejected, marks must be 0–100 |
-| 🖥️ **Clean CLI** | Numbered menu, clear output, demo data for instant testing |
+<table>
+<tr><th>Skill</th><th>How CampusDesk proves it</th></tr>
+<tr><td>🧩 <strong>OOP done properly</strong></td><td>Separate <code>Student</code> (data + grade logic) and <code>StudentManager</code> (list, search, sort, persistence) classes — not one giant file</td></tr>
+<tr><td>📚 <strong>Collections + Streams</strong></td><td>Search by name, sort by total marks, class average — with Java Collections and Streams</td></tr>
+<tr><td>💾 <strong>File persistence</strong></td><td>Students save to <code>students.csv</code> and reload on next run</td></tr>
+<tr><td>✅ <strong>Validation</strong></td><td>Duplicate roll numbers rejected, marks must be 0–100</td></tr>
+<tr><td>🖥️ <strong>Clean CLI</strong></td><td>Numbered menu, clear output, demo data for instant testing</td></tr>
+</table>
 
 </div>
 
@@ -81,15 +83,16 @@
 
 <div align="center">
 
-| # | Feature | What it does |
-|:---:|---|:---|
-| **1** | **Add student** | Roll, name, course — duplicate rolls rejected |
-| **2** | **Add marks** | Per subject, with automatic **total, average and grade (A/B/C/D/F)** |
-| **3** | **Ranked list** | View all students **ranked by total marks** |
-| **4** | **Search** | By roll number **or** name |
-| **5** | **Class stats** | Total students, class average, **topper** |
-| **6** | **Demo data** | 3 students loaded in one keypress |
-| **7** | **Auto-save** | Saves to `students.csv` on exit — re-run the app, your students are still there |
+<table>
+<tr><th>#</th><th>Feature</th><th>What it does</th></tr>
+<tr><td><strong>1</strong></td><td><strong>Add student</strong></td><td>Roll, name, course — duplicate rolls rejected</td></tr>
+<tr><td><strong>2</strong></td><td><strong>Add marks</strong></td><td>Per subject, with automatic <strong>total, average and grade (A/B/C/D/F)</strong></td></tr>
+<tr><td><strong>3</strong></td><td><strong>Ranked list</strong></td><td>View all students <strong>ranked by total marks</strong></td></tr>
+<tr><td><strong>4</strong></td><td><strong>Search</strong></td><td>By roll number <strong>or</strong> name</td></tr>
+<tr><td><strong>5</strong></td><td><strong>Class stats</strong></td><td>Total students, class average, <strong>topper</strong></td></tr>
+<tr><td><strong>6</strong></td><td><strong>Demo data</strong></td><td>3 students loaded in one keypress</td></tr>
+<tr><td><strong>7</strong></td><td><strong>Auto-save</strong></td><td>Saves to <code>students.csv</code> on exit — re-run the app, your students are still there</td></tr>
+</table>
 
 </div>
 
@@ -153,13 +156,14 @@ java -cp out com.campusdesk.Main
 
 <div align="center">
 
-| Layer | Technology |
-|:---:|:---|
-| ☕ **Language** | Java — pure JDK, no external libraries |
-| 📚 **Concepts** | OOP, Collections, Streams, File I/O, CSV persistence |
-| 🖥️ **Interface** | Clean console CLI — numbered menu |
-| 💾 **Storage** | `students.csv` — plain text, human-readable |
-| 🐧🪟 **Run** | `run.sh` (Linux/Mac) • `run.bat` (Windows) |
+<table>
+<tr><th>Layer</th><th>Technology</th></tr>
+<tr><td>☕ <strong>Language</strong></td><td>Java — pure JDK, no external libraries</td></tr>
+<tr><td>📚 <strong>Concepts</strong></td><td>OOP, Collections, Streams, File I/O, CSV persistence</td></tr>
+<tr><td>🖥️ <strong>Interface</strong></td><td>Clean console CLI — numbered menu</td></tr>
+<tr><td>💾 <strong>Storage</strong></td><td><code>students.csv</code> — plain text, human-readable</td></tr>
+<tr><td>🐧🪟 <strong>Run</strong></td><td><code>run.sh</code> (Linux/Mac) • <code>run.bat</code> (Windows)</td></tr>
+</table>
 
 </div>
 
@@ -203,21 +207,23 @@ Found a bug, a better grade rule, or a cleaner menu?
 
 <div align="center">
 
-### Built with 💜 by
+<h3>Built with 💜 by</h3>
 
-## **[Aryan Kumar Shah](https://github.com/aryancodes-dev)**
-### *Aspiring Software Developer*
+<h2><a href="https://github.com/aryancodes-dev">Aryan Kumar Shah</a></h2>
+<h3><em>Aspiring Software Developer</em></h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&logo=github)](https://github.com/aryancodes-dev)
-[![YouTube](https://img.shields.io/badge/YouTube-@aryancodes__dev-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@aryancodes_dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-aryancodes--dev.github.io-0B1220?style=for-the-badge)](https://aryancodes-dev.github.io/)
+<p>
+<a href="https://github.com/aryancodes-dev"><img src="https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://www.youtube.com/@aryancodes_dev"><img src="https://img.shields.io/badge/YouTube-@aryancodes__dev-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a>
+<a href="https://aryancodes-dev.github.io/"><img src="https://img.shields.io/badge/Portfolio-aryancodes--dev.github.io-0B1220?style=for-the-badge" alt="Portfolio"></a>
+</p>
 
-📧 **Email:** arynkmrshh@gmail.com
+<p>📧 <strong>Email:</strong> arynkmrshh@gmail.com</p>
 
----
+<hr>
 
-🎓 *Students, marks, and ranks — managed the clean Java way.* ☕
+<p>🎓 <em>Students, marks, and ranks — managed the clean Java way.</em> ☕</p>
 
-**⭐ If CampusDesk helped you learn OOP, star this repo! ⭐**
+<p><strong>⭐ If CampusDesk helped you learn OOP, star this repo! ⭐</strong></p>
 
 </div>
